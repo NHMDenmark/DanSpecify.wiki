@@ -7,5 +7,5 @@ DISCLAIMER: We are currently in a process of just gathering all the documentatio
 
 Pages added so far:
 
-1. [[User guide]]
+1. [[User Guide]]
 2. ...  
